@@ -44,3 +44,9 @@ Jan 1 | Fit review before installation: 335 presets map to 307 distinct jerseys.
 
 
 Jan 1 | Helmet investigation: all 355 helmet records unchanged through bundle reassignment. 417 layout and 34 stripe uses missing locally; 333 distinct links to investigate. Visible-layer exposure 197 distinct helmets, not proven failures. Compare Off-White 02 and 06 identical side layer first with original placements. Recheck stock asset dependencies independently of the generated membership list. Do not redraw until runtime proof.
+
+
+### 2027-01-01 | Offline repair review
+- Helmet dependency repair verified in isolation: 999 additive memberships. Live appearance unconfirmed. See build history.
+- 335 preset checks: 121 names enabled, 10 item tokens alone, 204 clear. Only 24 saved previews visibly overlapped art. Preserve fixed lettering. UA intends names; 21 extra sets lack both references, Throwback has zero blend. Review other exceptions before switching.
+- Restored layered BAPE 17 collar and corrected BAPE 08 rear emblem compression offline. Stock lining match does not prove an acceptable fit. Check side angles before installation. Retain prior working build.

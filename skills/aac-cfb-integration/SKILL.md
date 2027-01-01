@@ -27,3 +27,7 @@ For AAC work, update the [production journal](../../docs/changes.md) with every 
 
 ## Mandatory collar and player-name checks (all catalogs)
 Trace each designed collar on its specific template and inspect the worn front, V, left, right, rear and inside edge at full size and in motion-ready poses. Check baked textures as well as separate layers. Redraw and retest until no clipping, mismatched seams, stray pixels or gaps; do not compensate by shrinking the entire jersey. Preserve approved chest placement and intentional collar text. Mark obscured angles unverified. Log proof and version per colorway. A front approval is not collar or full-kit approval. Check player surnames separately from fixed artwork and verify in game, not only the editor. Preserve explicit name exceptions including Under Armour.
+
+
+### 2027-01-01 | Uniform review gates
+Check local stock layout and stripe dependencies separately from custom memberships before editing helmet transforms. Test either the single control or the complete repair, never both. For names check the external font overlay color texture and the item nameplate token independently; zero blend alone is not OFF. Test with a real player and preserve printed artwork. Compare collar ribbing, stripe and inset proportions against the approved original in front, side, back and bent poses. A stock match establishes origin, not quality. See docs/build-history.md.
