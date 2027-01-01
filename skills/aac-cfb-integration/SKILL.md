@@ -23,3 +23,7 @@ Compare built-in switches, existing alternate routes and known working donors be
 - After each test, record the change, evidence, rejected alternatives, uncertainty and next action. Preserve the records when retiring old binary builds.
 
 For AAC work, update the [production journal](../../docs/changes.md) with every change. Add a [case study](../../docs/build-history.md) for breakthroughs and record [font results](../../docs/fonts.md) per view. When installed separately, use the project’s own documentation directory instead.
+
+
+## Mandatory collar and player-name checks (all catalogs)
+Trace each designed collar on its specific template and inspect the worn front, V, left, right, rear and inside edge at full size and in motion-ready poses. Check baked textures as well as separate layers. Redraw and retest until no clipping, mismatched seams, stray pixels or gaps; do not compensate by shrinking the entire jersey. Preserve approved chest placement and intentional collar text. Mark obscured angles unverified. Log proof and version per colorway. A front approval is not collar or full-kit approval. Check player surnames separately from fixed artwork and verify in game, not only the editor. Preserve explicit name exceptions including Under Armour.
