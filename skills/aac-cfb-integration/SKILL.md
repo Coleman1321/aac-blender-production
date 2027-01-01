@@ -21,3 +21,5 @@ Compare built-in switches, existing alternate routes and known working donors be
 - Keep a known working fallback. Obtain permission for deployment and roster changes. Never change security settings. Test offline with one standalone package, verify the mounted manifest and active roster, then switch home schools in the same session. Compare a cold launch when order matters.
 - Mark **offline**, **exported**, **mounted** and **observed in game** separately. Test Dynasty only in an authorized disposable save; verify conference membership, schedules, roster, uniforms, stadium and persistence after reopening.
 - After each test, record the change, evidence, rejected alternatives, uncertainty and next action. Preserve the records when retiring old binary builds.
+
+For AAC work, update the [production journal](../../docs/changes.md) with every change. Add a [case study](../../docs/build-history.md) for breakthroughs and record [font results](../../docs/fonts.md) per view. When installed separately, use the project’s own documentation directory instead.

@@ -1,5 +1,7 @@
 # AAC Production Skills
 
+[How we built the AAC](docs/build-history.md) · [Change log](docs/changes.md) · [Custom number tests](docs/fonts.md)
+
 Two installable workflows for custom college football projects. Start with the problem you see.
 
 | Category | Question | Guide |
