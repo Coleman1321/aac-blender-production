@@ -41,3 +41,6 @@ Jan 1, 2027 | All Venues 2.5.0 test export. Preserve base mod metadata before co
 
 
 Jan 1 | Fit review before installation: 335 presets map to 307 distinct jerseys. Three BAPE varsity colorways lost intentional overlap already in saved fits, so compare approved art, fitted and live separately before blaming bundle routing. Balenciaga BUA front differs from corrected offline version. 24 preview text flags are not proven gameplay issues. Separate approval of concept, fitted revision and live outcome. Hold installation; retain Clean until tested.
+
+
+Jan 1 | Helmet investigation: all 355 helmet records unchanged through bundle reassignment. 417 layout and 34 stripe uses missing locally; 333 distinct links to investigate. Visible-layer exposure 197 distinct helmets, not proven failures. Compare Off-White 02 and 06 identical side layer first with original placements. Recheck stock asset dependencies independently of the generated membership list. Do not redraw until runtime proof.
