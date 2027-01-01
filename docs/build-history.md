@@ -38,7 +38,7 @@ An empty opening shot, a road team outside the tunnel and a cut behind the stand
 
 ## Current evidence and next tests
 
-- [Dynamic number fonts](fonts.md): packaged paths verified, exact on-player rendering pending.
+- [Dynamic number fonts](fonts.md): packaged paths verified, first front-zero preview match; gameplay pending.
 - Combined stadiums: the first in-memory composition found 17,201 distinct entry names. That is not final export or gameplay proof. Later camera, pad, foliage and material changes require a fresh combined check. In seven venues the pad material was reached through host venue visuals rather than the private alias. Check both ends in the game.
 - Production still to verify: all-school live run, persistence in Dynasty, custom practice routing and ASN presentation. Treat community previews as references, not installed features.
 
