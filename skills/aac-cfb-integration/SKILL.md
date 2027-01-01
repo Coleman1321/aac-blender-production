@@ -1,0 +1,23 @@
+---
+name: aac-cfb-integration
+description: "Audit College Football 27 TeamBuilder imports, TLA and FAE merges, donor identity, roster precedence, uniform bundles, stalled Play Now previews, stadium materials, camera cuts and combined releases."
+---
+
+# College football integration
+
+Use an isolated working copy. Begin read-only. Record the game build, editor, plugin, source revision, known working fallback and approved scope. The examples come from build 4343401. Recheck schemas and available slots after updates. Never treat example IDs as free slots.
+
+1. [Import and identity](references/import.md): verify the school, roster and home venue separately.
+2. [Uniforms](references/uniforms.md): trace equipment references and count actual bundle occupants.
+3. [Venues](references/venues.md): verify scene selection, geometry, lighting, entrances and presentation.
+4. [Test record](references/test-record.md): copy one per school. Track unresolved issues, not just passes.
+
+## Combine and verify
+
+Compare built-in switches, existing alternate routes and known working donors before adding records. Explain the options and tradeoffs before requesting another launch. Preserve the design unless a change is approved.
+
+- Join the builders' manifests by resolved EBX GUID, resource ID and chunk GUID. Compare content hashes and bundle membership. Never let a later file silently replace an earlier conflicting edit. Merge shared shader tables and camera selectors by key, checking untouched branches.
+- Reopen the combined project, export once and compare the independent package readback against the intended change set. Check missing dependencies, warnings, new records, duplicate IDs, untouched stock teams and neutral events. A clean merge does not prove that the game renders anything.
+- Keep a known working fallback. Obtain permission for deployment and roster changes. Never change security settings. Test offline with one standalone package, verify the mounted manifest and active roster, then switch home schools in the same session. Compare a cold launch when order matters.
+- Mark **offline**, **exported**, **mounted** and **observed in game** separately. Test Dynasty only in an authorized disposable save; verify conference membership, schedules, roster, uniforms, stadium and persistence after reopening.
+- After each test, record the change, evidence, rejected alternatives, uncertainty and next action. Preserve the records when retiring old binary builds.

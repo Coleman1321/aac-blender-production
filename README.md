@@ -1,26 +1,27 @@
-# AAC Blender Production
+# AAC Production Skills
 
-A project skill for people and agents reviewing football stadiums and uniforms in Blender and Football Asset Editor (FAE). It gives the reviewer a repeatable way to answer three different questions: **Does it match the design? Did it survive export? Does it work in the game?**
+Two installable workflows for custom college football projects. Start with the problem you see.
 
-[Read the skill](skills/aac-blender-production/SKILL.md) · [Production handoff](HANDOFF.md) · [Copy the review form](REVIEW.md)
+| Category | Question | Guide |
+| --- | --- | --- |
+| Design and Blender | Does the stadium or uniform match the approved design? | [Blender production](skills/aac-blender-production/SKILL.md) |
+| Import and identity | Why does the right field load under the wrong school name? | [TeamBuilder, TLA and rosters](skills/aac-cfb-integration/references/import.md) |
+| Uniforms | Why do previews freeze, disappear or carry over? | [Preview and bundle checks](skills/aac-cfb-integration/references/uniforms.md) |
+| Stadiums and presentation | Why does a roof disappear or a camera end up behind the stands? | [Venues, materials and entrances](skills/aac-cfb-integration/references/venues.md) |
+| Release QA | Can all schools load together? | [Integration skill](skills/aac-cfb-integration/SKILL.md) · [Test record](skills/aac-cfb-integration/references/test-record.md) |
 
-## What you get
+## Install
 
-The skill is a Markdown instruction file, not a Blender add-on. It describes how to set up a comparison, model connected spaces, review lettering and materials, render evidence and check exports. It contains links to the six source workflows. No third-party implementation, game data, team artwork, local configuration, scene files or executables are included.
+Copy either complete folder under `skills/` into your project's `.agents/skills/`. Keep the references beside each SKILL.md. Compare before replacing existing files. Start a fresh session and invoke the skill by name, or follow it manually.
 
-## Use it in a project
+> Use $aac-cfb-integration in audit mode. Trace one home team from its roster entry to the field, check shared uniform routes and tell me which claims still require a live test. Do not change files.
 
-1. Download this repository. Copy the **aac-blender-production** directory from **skills/** into **.agents/skills/** at your project root. The final file should be **.agents/skills/aac-blender-production/SKILL.md**. If it already exists, compare before replacing it.
-2. In a new project session, select the skill by name or give the reviewer the file directly. A human can follow the same steps without an agent.
-3. Supply your own approved views, editable source, project builder, Blender environment with Python (bpy) and, for native verification only, a compatible FAE setup. Record the actual versions used. Nothing here installs those tools.
-4. Start with an audit. Specify what can change and what is locked. Use the [review form](REVIEW.md) for results. Review-only work should leave the source untouched.
+These are instructions, not a mod download. Bring your own authorized sources and tools. The public edition excludes game files, saves, artwork, local environment details and project-specific build scripts.
 
-**Example request**
+## Blender workflow
+
+[Production handoff](HANDOFF.md) · [Review form](REVIEW.md)
 
 > Use $aac-blender-production in audit mode. Compare the current stadium to the approved broadcast camera and tunnel view. Check the fascia lettering, roof clearance and obstructed seats. Give me a count and locations for sampled failures, identify estimates and tell me what remains untested. No edits or launch.
 
 For a first check without FAE, compare a neutral and a lit render of the same scene with the same camera. The framing and silhouette should agree. Mark the native and gameplay stages **not tested**.
-
-## Scope
-
-The guide does not run tests by itself, import teams, repair runtime lookups or authorize publishing. Its job is to make decisions and evidence portable. Start with the [handoff](HANDOFF.md) before changing a scene.
