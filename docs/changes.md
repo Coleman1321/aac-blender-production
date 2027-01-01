@@ -38,3 +38,6 @@ We staged 46 team-scoped replacements: fifteen main environment marks, fifteen l
 
 
 Jan 1, 2027 | All Venues 2.5.0 test export. Preserve base mod metadata before composing the eight-school layer: the joined project did not inherit it. Apply seven stadiums, safety and detail, then join eight with guarded shared selector, views, pads, surfaces, midrun, environment and neutral slogans. Reopened 17,309 entries; 177,484/177,484 changes match without warnings or notes. No baseline memberships lost, 40,393 required memberships and 450 number paths complete. Not gameplay proof. Check both entrances, camera cuts, fan signs, goalpost padding, vegetation, shader response and shared defaults at each home venue. Editor shows EA placeholder paint on Hellstar and Margiela, also present before merge. Check live before altering their field recipes. Keep Clean 2.4.6 as fallback.
+
+
+Jan 1 | Fit review before installation: 335 presets map to 307 distinct jerseys. Three BAPE varsity colorways lost intentional overlap already in saved fits, so compare approved art, fitted and live separately before blaming bundle routing. Balenciaga BUA front differs from corrected offline version. 24 preview text flags are not proven gameplay issues. Separate approval of concept, fitted revision and live outcome. Hold installation; retain Clean until tested.
