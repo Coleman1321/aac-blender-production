@@ -29,3 +29,9 @@ The isolated correction cleared 24 populated fields across 15 schools. One was a
 ## 2027-01-01 | BAPE number and chest review
 
 [Front zero comparison](fonts.md) observed in Play Now. The pink BAP-17-PK chest placement was flagged as too high. Check wordmark-to-number spacing on fitted game models across teams before moving any shared template. No layout correction verified yet.
+
+## 2027-01-01 | Why a correct menu can hide old stadium branding
+
+The main logo and helmet previews had already changed. A side-by-side inspection of the decoded environment textures still showed original school graphics on the other 15 teams. The lesson is to inspect what a material samples, not just what the team selector displays.
+
+We staged 46 team-scoped replacements: fifteen main environment marks, fifteen logo sheets, fifteen goal-pad decal sources and one additional stadium screen asset. Two sheets used a different suffix and one a different height. A first name search also mistook the Charlotte prefix for the common character token. Restrict writes to the exact school and asset family; exclude bowls, shared flag geometry and unrelated teams. Reopen the texture project and check each surface in its actual UV window. A replacement file is not proof of the final framing or render. Rollback: omit this layer, not the underlying school or roster.
