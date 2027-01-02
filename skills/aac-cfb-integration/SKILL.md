@@ -31,3 +31,7 @@ Trace each designed collar on its specific template and inspect the worn front, 
 
 ### 2027-01-01 | Uniform review gates
 Check local stock layout and stripe dependencies separately from custom memberships before editing helmet transforms. Test either the single control or the complete repair, never both. For names check the external font overlay color texture and the item nameplate token independently; zero blend alone is not OFF. Test with a real player and preserve printed artwork. Compare collar ribbing, stripe and inset proportions against the approved original in front, side, back and bent poses. A stock match establishes origin, not quality. See docs/build-history.md.
+
+
+### Earned stickers
+Resolve prideStickerTextureMap to its internal TextureMap object and use TextureName. Count base sheets separately from linked helmets and player awards. Check both profiles and partial/full progression. Never infer award totals from prideStickerCount alone.
