@@ -50,3 +50,6 @@ Jan 1 | Helmet investigation: all 355 helmet records unchanged through bundle re
 - Helmet dependency repair verified in isolation: 999 additive memberships. Live appearance unconfirmed. See build history.
 - 335 preset checks: 121 names enabled, 10 item tokens alone, 204 clear. Only 24 saved previews visibly overlapped art. Preserve fixed lettering. UA intends names; 21 extra sets lack both references, Throwback has zero blend. Review other exceptions before switching.
 - Restored layered BAPE 17 collar and corrected BAPE 08 rear emblem compression offline. Stock lining match does not prove an acceptable fit. Check side angles before installation. Retain prior working build.
+
+
+2027-01-01 | AllVenues 2.5.0 selected alone for Play Now. Package hash checked, Official roster unchanged, two superseded tests retired. Revert to Clean 2.4.6 if needed. Live checks pending for all 16 home venues. Uniform revisions excluded. Separate offline test: isolate inner lining before changing geometry. On three jerseys only, suppressing the TShirtandPads tint exposed the tonal rib across three poses. Inspect the full layer per jersey; do not apply globally.
