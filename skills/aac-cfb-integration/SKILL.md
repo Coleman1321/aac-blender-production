@@ -38,3 +38,6 @@ Resolve prideStickerTextureMap to its internal TextureMap object and use Texture
 
 
 2027-01-01 | Check TEAM.THPS (19 stock schools), direct and ES sticker maps, then Player.NumPrideStickers independently. Supreme passed offline fit checks only. See build history.
+
+
+2027-01-01 | Direct helmet fields alone did not render the earned sheet. A private material preset on the shared red helmet worked in the editor. Hold the shell and art constant, step only the in-memory threshold and restore it. Rear views confirmed 0/1/2/12/24/48 simulated marks. Check shared preset isolation and actual package availability before integration. No Dynasty award or reload proof. Separately, the 16-venue Play Now test exited during home selection after Northwestern, before any stadium loaded. Retry via conference filter; do not attribute this to a venue or the uninstalled sticker pilot.
