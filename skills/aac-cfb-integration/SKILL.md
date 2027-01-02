@@ -35,3 +35,6 @@ Check local stock layout and stripe dependencies separately from custom membersh
 
 ### Earned stickers
 Resolve prideStickerTextureMap to its internal TextureMap object and use TextureName. Count base sheets separately from linked helmets and player awards. Check both profiles and partial/full progression. Never infer award totals from prideStickerCount alone.
+
+
+2027-01-01 | Check TEAM.THPS (19 stock schools), direct and ES sticker maps, then Player.NumPrideStickers independently. Supreme passed offline fit checks only. See build history.
